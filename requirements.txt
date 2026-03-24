@@ -1,0 +1,15 @@
+flask
+python-dotenv
+pandas
+PyPDF2
+sentence-transformers
+scikit-learn
+nltk
+langchain
+langchain-openai
+langchain-community
+langchain-text-splitters
+langgraph
+graphviz
+pypdf
+openai
